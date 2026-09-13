@@ -11,10 +11,12 @@
 
 ## Documentation
 
-Start with the [Features](Features) overview, then continue to the [Assembly Guide](Assembly-Guide) for hardware, wiring, enclosure, build and flash, and first-time setup.
+Follow the documentation workflow from [Features](Features) to [Hardware & Printing](Hardware-and-Printing-Guide), [Assembly Guide](Assembly-Guide), and [Setup Guide](Setup-Guide).
 
 - [Features](Features)
+- [Hardware & Printing Guide](Hardware-and-Printing-Guide)
 - [Assembly Guide](Assembly-Guide)
+- [Setup Guide](Setup-Guide)
 - [User Guide](User-Guide)
 - [Development Guide](Development-Guide)
 
