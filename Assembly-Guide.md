@@ -1,4 +1,4 @@
-# OctoScale Project Guide
+# OctoScale Assembly Guide
 
 NFC filament scale for OctoPrint and SpoolManagerExtended. This page contains the hardware, assembly, firmware, setup, architecture, and contribution documentation formerly kept in the project README.
 
