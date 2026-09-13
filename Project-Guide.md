@@ -2,8 +2,6 @@
 
 NFC filament scale for OctoPrint and SpoolManagerExtended. This page contains the hardware, assembly, firmware, setup, architecture, and contribution documentation formerly kept in the project README.
 
-![Assembled OctoScale with a spool on the scale](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/OctoScale.jpg)
-
 ## Features
 
 ### Scale
