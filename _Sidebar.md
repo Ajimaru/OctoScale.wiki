@@ -1,5 +1,6 @@
 ## Guides
 
+- [Features](Features)
 - [Assembly Guide](Assembly-Guide)
 - [User Guide](User-Guide)
 - [Development Guide](Development-Guide)

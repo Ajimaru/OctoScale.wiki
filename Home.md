@@ -11,8 +11,10 @@
 
 ## Documentation
 
-See the complete [Assembly Guide](Assembly-Guide) for hardware, wiring, enclosure, build and flash, and first-time setup.
+Start with the [Features](Features) overview, then continue to the [Assembly Guide](Assembly-Guide) for hardware, wiring, enclosure, build and flash, and first-time setup.
 
+- [Features](Features)
+- [Assembly Guide](Assembly-Guide)
 - [User Guide](User-Guide)
 - [Development Guide](Development-Guide)
 

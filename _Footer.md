@@ -1,7 +1,8 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/Ajimaru/OctoScale/wiki/Assembly-Guide">Assembly Guide</a>
+  <a href="https://github.com/Ajimaru/OctoScale/wiki/Features">Features</a>
+  · <a href="https://github.com/Ajimaru/OctoScale/wiki/Assembly-Guide">Assembly Guide</a>
   · <a href="https://github.com/Ajimaru/OctoScale/wiki/User-Guide">User Guide</a>
   · <a href="https://github.com/Ajimaru/OctoScale/wiki/Development-Guide">Development Guide</a>
   · <a href="https://github.com/Ajimaru/OctoScale">Repository</a>
