@@ -13,4 +13,4 @@
 
 Follow the documentation workflow from [Features](Features) to [Hardware & Printing](Hardware-and-Printing-Guide), [Assembly Guide](Assembly-Guide), and [Setup Guide](Setup-Guide).
 
-![Assembled OctoScale with a spool on the scale](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/OctoScale.jpg)
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/OctoScale.jpg" width="380" alt="Assembled OctoScale with a spool on the scale">
