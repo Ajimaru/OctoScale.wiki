@@ -42,7 +42,7 @@ Foreign tags such as Snapmaker U1 tags fall back to a UID lookup in SpoolManager
 
 ## Hardware BOM
 
-![All OctoScale hardware components laid out](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/hardware.jpg)
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/hardware.jpg" width="830" alt="All OctoScale hardware components laid out">
 
 | Qty | Part | Notes |
 | --- | --- | --- |
@@ -83,7 +83,7 @@ The PN5180 uses the long wires because it sits below the spool. Other components
 
 ### Board variants
 
-![ESP32-S3-N16R8 development board](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ESP32-S3-N16R8.jpg)
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ESP32-S3-N16R8.jpg" width="420" alt="ESP32-S3-N16R8 development board">
 
 The reference is an ESP32-S3-N16R8: 16 MB flash, 8 MB octal PSRAM. The firmware needs an ESP32-S3 and at least 8 MB flash for two OTA app slots. PSRAM is not used.
 
@@ -95,8 +95,7 @@ All pin numbers below are GPIO numbers and match `src/main.cpp`. The PN5180 and 
 
 ### Power
 
-![USB-C breakout board](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/USB-C_breakout_board.jpg)
-![Mini-360 buck converter](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/Mini-360_buck_converter.jpg)
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/USB-C_breakout_board.jpg" width="300" alt="USB-C breakout board"> <img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/Mini-360_buck_converter.jpg" width="300" alt="Mini-360 buck converter">
 
 Power enters through the USB-C breakout. The 5 V rail powers the ESP32-S3, PN5180 RF section, and TFT. The Mini-360 converts 5 V to 3.3 V for the HX711, PN5180 logic, and external WS2812. Everything shares one ground.
 
@@ -106,7 +105,7 @@ Never power the ESP32-S3 from USB while external 5 V is connected to its `5V`/`V
 
 ### Signal wiring
 
-![5 kg load cell with HX711 breakout and acrylic mounting plates](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/HX711_5kg_load_cell_acrylic_mounting_plates_combo.jpg)
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/HX711_5kg_load_cell_acrylic_mounting_plates_combo.jpg" width="420" alt="5 kg load cell with HX711 breakout and acrylic mounting plates">
 
 | Component | Pin | ESP32-S3 / rail |
 | --- | --- | --- |
@@ -121,10 +120,10 @@ Never power the ESP32-S3 from USB while external 5 V is connected to its `5V`/`V
 | Buzzer | `+`, `-` | GPIO 7, GND |
 | External WS2812 | `DIN`, `VCC`, `GND` | GPIO 9, 3.3 V, GND |
 
-![PN5180 NFC module](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg)
-![S11-05 module with ST7789 display, EC11 encoder, and two buttons](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg)
-![Passive buzzer](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/buzzer.jpg)
-![WS2812 RGB LED module](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/WS2812.jpg)
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg" width="420" alt="PN5180 NFC module">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg" width="420" alt="S11-05 module with ST7789 display, EC11 encoder, and two buttons">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/buzzer.jpg" width="420" alt="Passive buzzer">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/WS2812.jpg" width="420" alt="WS2812 RGB LED module">
 
 GPIO 44 is often labelled `RX`; it is still GPIO 44. If encoder rotation is reversed, swap `A` and `B`. If weight becomes negative when loaded, swap the load-cell white and green wires. PN5180 `GPIO`, `AUX`, and `REQ` remain unconnected.
 

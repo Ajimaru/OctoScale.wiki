@@ -1,7 +1,7 @@
 # OctoScale Wiki
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/octoscale_logo.png" alt="OctoScale" width="320">
+	<img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/octoscale_logo.png" alt="OctoScale" width="260">
 </p>
 
 <p align="center">
