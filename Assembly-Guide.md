@@ -37,25 +37,4 @@ Complete summary: GPIO 5/6 HX711; 7 buzzer; 9 external WS2812; 10 PN5180 NSS; 11
 
 Mounting order is printed part, board, spacer, screw. Component names are embossed on the printed parts. The external WS2812 has no dedicated seat: solder its wires, test it, then glue it inside `OctoScaleLit.stl` behind the front opening. Use transparent filament for `OctoScaleLEDCover.stl`; sparse infill makes the diffuser cloudy.
 
-## Project layout
-
-| Path | Contents |
-| --- | --- |
-| `src/main.cpp` | WiFi/OTA, HX711, PN5180 task, flow state machine, HTTP endpoints |
-| `src/pn5180nfc.h` | NFC read/write for tag types and payload formats |
-| `src/openprinttag.h`, `src/cbor.h` | OpenPrintTag support and CBOR codec |
-| `src/menu.h`, `src/display.h`, `src/encoder.h` | TFT menu, display driver, and input |
-| `src/web_ui.h` | Web UI as a PROGMEM HTML string |
-| `src/octoprint.h`, `src/spooldb.h` | OctoPrint instances, lookups, and DB failover |
-| `src/backup.h` | Encrypted configuration backup/restore |
-| `src/buzzer.h` | Event tones and buzzer modes |
-| `src/dbglog.h` | In-RAM debug log ring buffer |
-| `src/OctoFontMid.h`, `src/OctoFontBig.h` | Generated VLW fonts |
-| `src/OctoLogo.h` | RGB565 logo bitmap |
-| `src/version.h` | `FW_VERSION`, bump for releases |
-| `tools/make_vlw.py` | Regenerates VLW font headers |
-| `lib/PN5180 Library/` | Vendored and patched PN5180 driver |
-
-The HX711 and PN5180 tasks run on core 0; WiFi, HTTP, and OTA run on core 1. This isolation prevents unbounded PN5180 wait loops from freezing the web server.
-
 Continue with the [Setup Guide](Setup-Guide) for build, flash, and first-time configuration.
