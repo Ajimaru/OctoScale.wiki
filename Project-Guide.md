@@ -2,6 +2,8 @@
 
 NFC filament scale for OctoPrint and SpoolManagerExtended. This page contains the hardware, assembly, firmware, setup, architecture, and contribution documentation formerly kept in the project README.
 
+![Assembled OctoScale with a spool on the scale](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/OctoScale.jpg)
+
 ## Features
 
 ### Scale
@@ -42,6 +44,8 @@ Foreign tags such as Snapmaker U1 tags fall back to a UID lookup in SpoolManager
 
 ## Hardware BOM
 
+![All OctoScale hardware components laid out](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/hardware.jpg)
+
 | Qty | Part | Notes |
 | --- | --- | --- |
 | 1 | ESP32-S3-N16R8 (YD-ESP32-S3 / DevKitC-1) | 16 MB flash, 8 MB octal PSRAM; R8/OPI variant is the reference board |
@@ -81,6 +85,8 @@ The PN5180 uses the long wires because it sits below the spool. Other components
 
 ### Board variants
 
+![ESP32-S3-N16R8 development board](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ESP32-S3-N16R8.jpg)
+
 The reference is an ESP32-S3-N16R8: 16 MB flash, 8 MB octal PSRAM. The firmware needs an ESP32-S3 and at least 8 MB flash for two OTA app slots. PSRAM is not used.
 
 For an 8 MB board, set both `board_upload.flash_size` and `board_build.flash_size` to `8MB` in `platformio.ini`. For boards without octal PSRAM, remove `-DBOARD_HAS_PSRAM` and `board_build.arduino.memory_type = qio_opi`. Four MB flash is not supported without a custom partition table.
@@ -91,6 +97,9 @@ All pin numbers below are GPIO numbers and match `src/main.cpp`. The PN5180 and 
 
 ### Power
 
+![USB-C breakout board](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/USB-C_breakout_board.jpg)
+![Mini-360 buck converter](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/Mini-360_buck_converter.jpg)
+
 Power enters through the USB-C breakout. The 5 V rail powers the ESP32-S3, PN5180 RF section, and TFT. The Mini-360 converts 5 V to 3.3 V for the HX711, PN5180 logic, and external WS2812. Everything shares one ground.
 
 Before connecting any load, feed the Mini-360 with 5 V and adjust `OUT+` to exactly 3.3 V with a multimeter. Connect the 470 uF capacitor directly across PN5180 `#5V` and `GND`.
@@ -98,6 +107,8 @@ Before connecting any load, feed the Mini-360 with 5 V and adjust `OUT+` to exac
 Never power the ESP32-S3 from USB while external 5 V is connected to its `5V`/`VBUS`/`VIN` pin. Disconnect the external supply for the first USB flash and any later recovery flash.
 
 ### Signal wiring
+
+![5 kg load cell with HX711 breakout and acrylic mounting plates](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/HX711_5kg_load_cell_acrylic_mounting_plates_combo.jpg)
 
 | Component | Pin | ESP32-S3 / rail |
 | --- | --- | --- |
@@ -111,6 +122,11 @@ Never power the ESP32-S3 from USB while external 5 V is connected to its `5V`/`V
 | Encoder/buttons | `A`, `B`, `PUSH`, `KO` | GPIO 15, 16, 17, 18; other switch legs to GND |
 | Buzzer | `+`, `-` | GPIO 7, GND |
 | External WS2812 | `DIN`, `VCC`, `GND` | GPIO 9, 3.3 V, GND |
+
+![PN5180 NFC module](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg)
+![S11-05 module with ST7789 display, EC11 encoder, and two buttons](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg)
+![Passive buzzer](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/buzzer.jpg)
+![WS2812 RGB LED module](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/WS2812.jpg)
 
 GPIO 44 is often labelled `RX`; it is still GPIO 44. If encoder rotation is reversed, swap `A` and `B`. If weight becomes negative when loaded, swap the load-cell white and green wires. PN5180 `GPIO`, `AUX`, and `REQ` remain unconnected.
 
