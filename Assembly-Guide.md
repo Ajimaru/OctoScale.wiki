@@ -135,7 +135,7 @@ Printable parts are in `stl_files/`:
 
 | File | Qty | Part | Settings |
 | --- | --- | --- | --- |
-| `OcroScale_Top.stl` | 1 | Top plate; spool rests here; PN5180 below | 0.2 mm layers, 0.25 mm first layer, 15% infill |
+| `OctoScale_Top.stl` | 1 | Top plate; spool rests here; PN5180 below | 0.2 mm layers, 0.25 mm first layer, 15% infill |
 | `OctoScaleBottom.stl` | 1 | Base for load cell, ESP32-S3, and power | Same |
 | `OctoScaleLit.stl` | 1 | Front lid for display and status LED | Same |
 | `OctoScaleScreenBazel.stl` | 1 | Display bezel, 64 x 47 x 1.6 mm | Same |
