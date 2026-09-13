@@ -12,3 +12,5 @@
 ## Documentation
 
 See the complete [Project Guide](Project-Guide) for features, hardware, wiring, enclosure, build and flash, first-time setup, project layout, and contributing.
+
+![Assembled OctoScale with a spool on the scale](https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/OctoScale.jpg)
