@@ -20,16 +20,16 @@ Never power the ESP32-S3 from USB while external 5 V is connected to its `5V`/`V
 
 | Component | Pin | ESP32-S3 / rail |
 | --- | --- | --- |
-| Load cell | red / black / white / green | HX711 `E+` / `E-` / `A-` / `A+` |
-| HX711 | `VCC`, `GND`, `DT`, `SCK` | 3.3 V, GND, GPIO 5, GPIO 6 |
-| PN5180 | `+5V`, `+3.3V`, `GND` | 5 V, 3.3 V, GND |
-| PN5180 | `SCK`, `MOSI`, `MISO`, `NSS` | GPIO 12, 11, 13, 10 |
-| PN5180 | `BUSY`, `RST`, `IRQ` | GPIO 14, 21, 47 |
-| TFT/encoder module | `VCC`, `GND` | 5 V, GND |
-| TFT | `SCL`, `SDA`, `CS`, `DC`, `RES`, `BLK` | GPIO 42, 44, 38, 39, 40, 41 |
-| Encoder/buttons | `A`, `B`, `PUSH`, `KO` | GPIO 15, 16, 17, 18; other switch legs to GND |
-| Buzzer | `+`, `-` | GPIO 7, GND |
-| External WS2812 | `DIN`, `VCC`, `GND` | GPIO 9, 3.3 V, GND |
+| Load cell<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/HX711_5kg_load_cell_acrylic_mounting_plates_combo.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/HX711_5kg_load_cell_acrylic_mounting_plates_combo.jpg" width="80" alt="Load cell preview"></a> | red / black / white / green | HX711 `E+` / `E-` / `A-` / `A+` |
+| HX711<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/HX711_5kg_load_cell_acrylic_mounting_plates_combo.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/HX711_5kg_load_cell_acrylic_mounting_plates_combo.jpg" width="80" alt="HX711 preview"></a> | `VCC`, `GND`, `DT`, `SCK` | 3.3 V, GND, GPIO 5, GPIO 6 |
+| PN5180<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg" width="80" alt="PN5180 preview"></a> | `+5V`, `+3.3V`, `GND` | 5 V, 3.3 V, GND |
+| PN5180<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg" width="80" alt="PN5180 preview"></a> | `SCK`, `MOSI`, `MISO`, `NSS` | GPIO 12, 11, 13, 10 |
+| PN5180<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg" width="80" alt="PN5180 preview"></a> | `BUSY`, `RST`, `IRQ` | GPIO 14, 21, 47 |
+| TFT/encoder module<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg" width="80" alt="TFT and encoder preview"></a> | `VCC`, `GND` | 5 V, GND |
+| TFT<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg" width="80" alt="TFT preview"></a> | `SCL`, `SDA`, `CS`, `DC`, `RES`, `BLK` | GPIO 42, 44, 38, 39, 40, 41 |
+| Encoder/buttons<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg" width="80" alt="Encoder and buttons preview"></a> | `A`, `B`, `PUSH`, `KO` | GPIO 15, 16, 17, 18; other switch legs to GND |
+| Buzzer<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/buzzer.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/buzzer.jpg" width="80" alt="Passive buzzer preview"></a> | `+`, `-` | GPIO 7, GND |
+| External WS2812<br><a href="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/WS2812.jpg"><img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/WS2812.jpg" width="80" alt="WS2812 preview"></a> | `DIN`, `VCC`, `GND` | GPIO 9, 3.3 V, GND |
 
 <img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/PN5180_NFC_module.jpg" width="420" alt="PN5180 NFC module">
 <img src="https://raw.githubusercontent.com/Ajimaru/OctoScale/main/assets/ST7789_TFT_320x240_EC11_encoder_2buttons.jpg" width="420" alt="S11-05 module with ST7789 display, EC11 encoder, and two buttons">
